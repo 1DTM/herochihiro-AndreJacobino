@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(130deg, #628E75 0.66%, #1A4855 83.32%);
+box-shadow: 26px 24px 90px 0 rgba(31, 26, 51, 0.13);
+
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 165px 0 165px;
+}
+
+.menu .sociais{
+    gap: 50px;
+    padding-right: 30px;
+}
+
+.esquerda{
+    margin-top: 165px;
+    margin-left: 165px;
+    color: white;
+}
+
+.titulo{
+    padding-top: 14px;
+    color: #F9F9F9;
+    font-family: Poppins;
+    font-size: 68px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 109%;
+}
+
+.text{
+    padding-top: 25px;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 180%;
+    flex-wrap: wrap;
+}
+button{
+font-family: 'Poppins';
+width: 225px;
+height: 45px;
+font-size: 18px;
+transform: skewX(-20deg);
+margin-top: 40px;
+}
+
+.play{
+    background-color: #658E76;
+    color: white;
+}
+
+.trailer{
+    border-radius: 1px;
+    background-color: transparent;
+    color: white;
+}
+
+.container{
+    display: flex;
+}
+
+.direita{
+   padding-left: 300px;
+}
+
+@media (max-width: 1200px) {
+    .container{
+        flex-direction: column-reverse;
+    }
+
+    .menu{
+        margin: 40px 50px 0 50px;
+    }
+    .esquerda{
+        margin-left: 50px;
+        margin-top: 100px;
+    }
+    .direita{
+        padding-left: 100px;
+    }
+    .titulo{
+        font-size: 48px;
+    }
+    .text{
+        font-size: 14px;
+        width: 300px;
+    }
+    button{
+        width: 180px;
+        height: 40px;
+        font-size: 16px;
+    }
+    .direita img{
+        margin-left: -200px;
+    }
+    
+}
